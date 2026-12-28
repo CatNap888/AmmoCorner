@@ -6,7 +6,7 @@
 - Minecraft: `26.4` (целевая версия игры)
 - Java: 25
 - Fabric Loader: 0.20.1
-- Fabric API: `0.170.1+26.4.1` (совместим с Minecraft 26.4 и 26.4.1)
+- Fabric API: `0.170.1+26.4.1` (совместим с Minecraft 26.4 и 26.4)
 - Fabric Loom: `1.20.2` (stable)
 - Gradle: `9.9`
 - Mod Menu: 22.0.0-rc.3 (необязательная интеграция)
