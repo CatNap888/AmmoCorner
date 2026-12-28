@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "ammo_corner",
+  "version": "${version}",
+  "name": "Уголок боеприпасов",
+  "description": "Показывает количество стрел и фейерверков для лука и арбалета. Настраиваемая панель с анимацией и оформлением",
+  "authors": [
+    "Wendasi"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "ru.wendasi.ammocorner.AmmoCornerClient"
+    ],
+    "modmenu": [
+      "ru.wendasi.ammocorner.AmmoCornerModMenu"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "icon": "assets/ammo_corner/icon.png",
+  "suggests": {
+    "modmenu": "*",
+    "cloth-config": "*"
+  }
+}
